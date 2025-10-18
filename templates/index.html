@@ -3,62 +3,158 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Generar datos - Reglas y Heatmap</title>
+    <title>Grafico de Ventas y Productos Complementarios</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 2rem;
+        /* Reset básico */
+        * {
+            box-sizing: border-box;
         }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f7fa;
+            margin: 0;
+            padding: 2rem;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #2c3e50;
+        }
+
+        form {
+            max-width: 480px;
+            background: white;
+            margin: 0 auto 3rem auto;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
         label {
             display: block;
-            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #34495e;
         }
-        input, select {
-            padding: 0.3rem;
-            width: 200px;
+
+        input[type="date"],
+        input[type="text"],
+        select {
+            width: 100%;
+            padding: 0.6rem 0.8rem;
+            margin-bottom: 1.5rem;
+            border: 1.5px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
         }
+
+        input[type="date"]:focus,
+        input[type="text"]:focus,
+        select:focus {
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+        }
+
         button {
-            margin-top: 1.5rem;
-            padding: 0.5rem 1rem;
+            background-color: #3498db;
+            color: white;
+            font-size: 1.1rem;
+            padding: 0.7rem 1.4rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: 700;
+            box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+            transition: background-color 0.3s ease;
         }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
         #resultado {
-            margin-top: 2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 1.5rem 2rem;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+            font-family: 'Courier New', Courier, monospace;
             white-space: pre-wrap;
             max-height: 400px;
             overflow-y: auto;
-            border: 1px solid #ccc;
-            padding: 1rem;
-            background-color: #f9f9f9;
+            color: #2c3e50;
+            line-height: 1.4;
         }
+
+        #resultado::before {
+            content: "Resultados:";
+            display: block;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            color: #2980b9;
+        }
+
         #heatmap-img {
-            max-width: 100%;
-            margin-top: 1rem;
+            display: block;
+            max-width: 90vw;  /* ocupa hasta el 90% del ancho de la ventana */
+            width: 100%;
+            max-height: 800px; /* limitar altura para que no sea demasiado grande */
+            margin: 2rem auto 0 auto;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
             border: 1px solid #ddd;
+            object-fit: contain; /* para mantener proporción */
+        }
+
+
+        /* Scrollbar para el resultado */
+        #resultado::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        #resultado::-webkit-scrollbar-thumb {
+            background-color: #3498db;
+            border-radius: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 520px) {
+            form, #resultado, #heatmap-img {
+                width: 90%;
+                margin-left: auto;
+                margin-right: auto;
+            }
         }
     </style>
 </head>
 <body>
-    <h1>Generar Reglas o Heatmap</h1>
+    <h1>Visualización de Ventas y Productos Complementarios</h1>
     <form id="formulario">
-        <label>
-            Fecha inicio:
-            <input type="date" name="fecha_inicio" id="fecha_inicio" required />
-        </label>
-        <label>
-            Fecha fin:
-            <input type="date" name="fecha_fin" id="fecha_fin" required />
-        </label>
-        <label>
-            Producto (solo para heatmap, dejar vacío para todos):
-            <input type="text" name="nombre_producto" id="nombre_producto" placeholder="Ej: leche" />
-        </label>
-        <label>
-            Acción:
-            <select name="accion" id="accion" required>
-                <option value="reglas">Reglas</option>
-                <option value="heatmap">Heatmap</option>
-            </select>
-        </label>
+        <label for="fecha_inicio">Fecha inicio:</label>
+        <input type="date" name="fecha_inicio" id="fecha_inicio" required />
+
+        <label for="fecha_fin">Fecha fin:</label>
+        <input type="date" name="fecha_fin" id="fecha_fin" required />
+
+        <label for="nombre_producto">Producto (solo para heatmap, dejar vacío para todos):</label>
+        <select name="nombre_producto" id="nombre_producto" disabled>
+            <option value="">-- Selecciona un producto --</option>
+        </select>
+        <input type="hidden" name="nombre_producto" id="nombre_producto_hidden" value="" />
+        <label for="accion">Acción:</label>
+        <select name="accion" id="accion" required>
+            <option value="reglas">Reglas</option>
+            <option value="heatmap">Heatmap</option>
+        </select>
+
         <button type="submit">Generar</button>
     </form>
 
@@ -96,18 +192,28 @@
                     return;
                 }
 
+                await new Promise(resolve => setTimeout(resolve, 4000));
+
                 if (formData.get('accion') === 'reglas') {
                     const data = await response.json();
                     if (data.reglas && data.reglas.length > 0) {
-                        let textoReglas = 'Reglas de Asociación encontradas:\n\n';
+                        let textoReglas = '<h2>Reglas de Asociación encontradas:</h2>';
                         data.reglas.forEach((r, i) => {
-                            textoReglas += `${i + 1}. ${r.antecedents.join(', ')} => ${r.consequents.join(', ')}\n` +
-                                `   Soporte: ${r.support.toFixed(4)}, Confianza: ${r.confidence.toFixed(4)}, Lift: ${r.lift.toFixed(4)}\n\n`;
+                            textoReglas += `<div style="margin-bottom:1rem;">`;
+                            textoReglas += `<strong>Regla ${i + 1}:</strong><br>`;
+                            textoReglas += `Si un cliente compra <strong>${r.antecedents.join('</strong> y <strong>')}</strong>, entonces también compra <strong>${r.consequents.join('</strong> y <strong>')}</strong>.<br><br>`;
+                            textoReglas += `<ul>`;
+                            textoReglas += `<li>Probabilidad de que ocurra esta regla: ${(r.confidence * 100).toFixed(2)}%</li>`;
+                            textoReglas += `<li>Soporte (frecuencia de la regla): ${(r.support * 100).toFixed(2)}% de todas las transacciones</li>`;
+                            textoReglas += `<li>Lift (fuerza de la relación): ${r.lift.toFixed(2)} (mayor a 1 indica relación positiva)</li>`;
+                            textoReglas += `</ul>`;
+                            textoReglas += `</div>`;
                         });
-                        resultadoDiv.textContent = textoReglas;
+                        resultadoDiv.innerHTML = textoReglas;
                     } else {
                         resultadoDiv.textContent = 'No se encontraron reglas con los parámetros dados.';
                     }
+              
                 } else if (formData.get('accion') === 'heatmap') {
                     // Recibir imagen blob y mostrarla
                     const blob = await response.blob();
@@ -119,6 +225,53 @@
             } catch (error) {
                 resultadoDiv.textContent = 'Error en la petición: ' + error.message;
             }
+        });
+            const accionSelect = document.getElementById('accion');
+
+        const productoSelect = document.getElementById('nombre_producto');
+
+        // Función para cargar productos desde backend
+        async function cargarProductos() {
+            try {
+                const response = await fetch('/productos/');
+                if (!response.ok) throw new Error('No se pudo cargar productos');
+                const data = await response.json();
+
+                // Limpiar opciones actuales
+                productoSelect.innerHTML = '<option value="">-- Selecciona un producto --</option>';
+
+                data.productos.forEach(prod => {
+                    const option = document.createElement('option');
+                    option.value = prod;
+                    option.textContent = prod;
+                    productoSelect.appendChild(option);
+                });
+            } catch (error) {
+                console.error('Error cargando productos:', error);
+            }
+        }
+
+        // Función para bloquear o desbloquear producto según acción
+        function actualizarEstadoProducto() {
+            if (accionSelect.value === 'reglas') {
+                productoSelect.value = "";
+                productoSelect.disabled = true;
+                // Mostrar el hidden para enviar el campo vacío
+                document.getElementById('nombre_producto_hidden').disabled = false;
+            } else {
+                productoSelect.disabled = false;
+                // Ocultar o deshabilitar el hidden para no enviar dos campos
+                document.getElementById('nombre_producto_hidden').disabled = true;
+            }
+        }
+
+        // Eventos
+        accionSelect.addEventListener('change', actualizarEstadoProducto);
+
+        // Cargar productos al inicio y actualizar estado
+        window.addEventListener('load', async () => {
+            await cargarProductos();
+            actualizarEstadoProducto();
         });
     </script>
 </body>
