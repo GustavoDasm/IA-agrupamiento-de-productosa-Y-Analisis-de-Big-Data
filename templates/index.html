@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Generar datos - Reglas y Heatmap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem;
+        }
+        label {
+            display: block;
+            margin-top: 1rem;
+        }
+        input, select {
+            padding: 0.3rem;
+            width: 200px;
+        }
+        button {
+            margin-top: 1.5rem;
+            padding: 0.5rem 1rem;
+        }
+        #resultado {
+            margin-top: 2rem;
+            white-space: pre-wrap;
+            max-height: 400px;
+            overflow-y: auto;
+            border: 1px solid #ccc;
+            padding: 1rem;
+            background-color: #f9f9f9;
+        }
+        #heatmap-img {
+            max-width: 100%;
+            margin-top: 1rem;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <h1>Generar Reglas o Heatmap</h1>
+    <form id="formulario">
+        <label>
+            Fecha inicio:
+            <input type="date" name="fecha_inicio" id="fecha_inicio" required />
+        </label>
+        <label>
+            Fecha fin:
+            <input type="date" name="fecha_fin" id="fecha_fin" required />
+        </label>
+        <label>
+            Producto (solo para heatmap, dejar vacío para todos):
+            <input type="text" name="nombre_producto" id="nombre_producto" placeholder="Ej: leche" />
+        </label>
+        <label>
+            Acción:
+            <select name="accion" id="accion" required>
+                <option value="reglas">Reglas</option>
+                <option value="heatmap">Heatmap</option>
+            </select>
+        </label>
+        <button type="submit">Generar</button>
+    </form>
+
+    <div id="resultado"></div>
+    <img id="heatmap-img" alt="Heatmap generado" style="display:none" />
+
+    <script>
+        const form = document.getElementById('formulario');
+        const resultadoDiv = document.getElementById('resultado');
+        const heatmapImg = document.getElementById('heatmap-img');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            resultadoDiv.textContent = '';
+            heatmapImg.style.display = 'none';
+            heatmapImg.src = '';
+
+            const formData = new FormData(form);
+
+            // Validar que producto solo se use para heatmap (según tu lógica)
+            if (formData.get('accion') === 'reglas' && formData.get('nombre_producto').trim() !== '') {
+                alert('El campo Producto solo se usa para la acción Heatmap. Para reglas déjalo vacío.');
+                return;
+            }
+
+            try {
+                const response = await fetch('/generar-datos/', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    const errData = await response.json();
+                    resultadoDiv.textContent = 'Error: ' + (errData.error || errData.mensaje || 'Error desconocido');
+                    return;
+                }
+
+                if (formData.get('accion') === 'reglas') {
+                    const data = await response.json();
+                    if (data.reglas && data.reglas.length > 0) {
+                        let textoReglas = 'Reglas de Asociación encontradas:\n\n';
+                        data.reglas.forEach((r, i) => {
+                            textoReglas += `${i + 1}. ${r.antecedents.join(', ')} => ${r.consequents.join(', ')}\n` +
+                                `   Soporte: ${r.support.toFixed(4)}, Confianza: ${r.confidence.toFixed(4)}, Lift: ${r.lift.toFixed(4)}\n\n`;
+                        });
+                        resultadoDiv.textContent = textoReglas;
+                    } else {
+                        resultadoDiv.textContent = 'No se encontraron reglas con los parámetros dados.';
+                    }
+                } else if (formData.get('accion') === 'heatmap') {
+                    // Recibir imagen blob y mostrarla
+                    const blob = await response.blob();
+                    const url = URL.createObjectURL(blob);
+                    heatmapImg.src = url;
+                    heatmapImg.style.display = 'block';
+                    resultadoDiv.textContent = '';
+                }
+            } catch (error) {
+                resultadoDiv.textContent = 'Error en la petición: ' + error.message;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,916 @@
+idguiar,dia_semana,hora,producto,cantidad,precio,total
+7,Lunes,11:26:00,Jaba Industrial Reforzada,21,30.75,645.75
+8,Lunes,11:35:00,Jaba Perforada,233,23.75,5533.75
+8,Lunes,11:35:00,Jaba Apilable Blanca,255,29.99,7647.45
+9,Lunes,11:43:00,Jaba Perforada,23,23.75,546.25
+10,Lunes,11:49:00,Jaba Industrial Reforzada,21,30.75,645.75
+11,Lunes,11:50:00,Cartón Doble Corrugado,33,13.00,429.00
+11,Lunes,11:50:00,Jaba Blanca con Tapa,12,34.20,410.40
+12,Lunes,11:56:00,Jaba con Manijas Laterale,11,27.80,305.80
+12,Lunes,11:56:00,Fajos de Papel Blanco,22,14.00,308.00
+13,Lunes,11:58:00,Jaba Pesada,23,31.00,713.00
+14,Lunes,11:59:00,Jaba Perforada,23,23.75,546.25
+16,Martes,11:45:00,Jaba para Verduras,22,26.80,589.60
+28,Miércoles,16:23:03.560234,Jaba Apilable Blanca,11,29.99,329.89
+28,Miércoles,16:23:03.560234,Jaba Pescadera Negra,14,32.10,449.40
+28,Miércoles,16:23:03.560234,Jaba sin Tapa,5,24.75,123.75
+29,Domingo,16:23:03.748688,Jaba Plástica Azul,6,26.00,156.00
+32,Lunes,16:23:04.218237,Jaba Apilable Blanca,17,29.99,509.83
+32,Lunes,16:23:04.218237,Jaba para Frutas,11,27.40,301.40
+36,Miércoles,09:30:00,Producto A,8,25.50,204.00
+36,Miércoles,09:30:00,Jaba con Tapa,1,35.00,35.00
+36,Miércoles,09:30:00,Jaba para Frutas,10,27.40,274.00
+38,Miércoles,09:30:00,Producto A,12,25.50,306.00
+38,Miércoles,09:30:00,Jaba Pescadera Negra,19,32.10,609.90
+39,Lunes,16:23:05.232614,Jaba con Tapa,7,35.00,245.00
+39,Lunes,16:23:05.232614,Jaba con Tapa,20,35.00,700.00
+39,Lunes,16:23:05.232614,Jaba Industrial Reforzada,13,30.75,399.75
+40,Jueves,16:23:05.371701,Jaba Apilable Blanca,8,29.99,239.92
+40,Jueves,16:23:05.371701,Jaba Plástica Azul,7,26.00,182.00
+43,Miércoles,09:30:00,Producto A,6,25.50,153.00
+43,Miércoles,09:30:00,Jaba Apilable Blanca,8,29.99,239.92
+44,Lunes,16:23:06.708068,Jaba Apilable Blanca,1,29.99,29.99
+49,Viernes,16:23:08.202468,Jaba Pescadera Negra,1,32.10,32.10
+49,Viernes,16:23:08.202468,Jaba Plástica Roja,20,25.50,510.00
+56,Miércoles,16:23:09.201650,Jaba Pescadera Negra,10,32.10,321.00
+56,Miércoles,16:23:09.201650,Jaba con Tapa,11,35.00,385.00
+59,Domingo,16:23:09.641328,Jaba Plástica Azul,13,26.00,338.00
+59,Domingo,16:23:09.641328,Jaba con Tapa,4,35.00,140.00
+60,Domingo,16:23:09.840358,Jaba para Frutas,9,27.40,246.60
+60,Domingo,16:23:09.840358,Jaba Industrial Reforzada,6,30.75,184.50
+61,Martes,16:23:10.027847,Jaba con Tapa,8,35.00,280.00
+61,Martes,16:23:10.027847,Jaba Apilable Blanca,20,29.99,599.80
+62,Domingo,16:23:10.319906,Jaba Plástica Azul,17,26.00,442.00
+62,Domingo,16:23:10.319906,Jaba sin Tapa,7,24.75,173.25
+63,Miércoles,09:30:00,Jaba con Tapa,19,35.00,665.00
+63,Miércoles,09:30:00,Jaba con Tapa,2,35.00,70.00
+63,Miércoles,09:30:00,Producto A,15,25.50,382.50
+66,Miércoles,16:23:10.927126,Jaba Plástica Azul,8,26.00,208.00
+67,Domingo,16:23:11.161484,Jaba Apilable Blanca,8,29.99,239.92
+67,Domingo,16:23:11.161484,Jaba Plástica Roja,17,25.50,433.50
+69,Domingo,16:23:11.489441,Jaba Plástica Roja,3,25.50,76.50
+77,Miércoles,16:23:13.028711,Jaba para Frutas,9,27.40,246.60
+77,Miércoles,16:23:13.028711,Jaba Pescadera Negra,11,32.10,353.10
+77,Miércoles,16:23:13.028711,Jaba Plástica Azul,16,26.00,416.00
+80,Sábado,16:23:13.499835,Jaba Industrial Reforzada,7,30.75,215.25
+81,Jueves,16:23:13.620228,Jaba Plástica Azul,7,26.00,182.00
+82,Martes,16:23:13.698354,Jaba Frutera Grande,20,28.90,578.00
+84,Sábado,16:23:13.922920,Jaba Industrial Reforzada,17,30.75,522.75
+88,Domingo,16:23:14.767766,Jaba Frutera Grande,9,28.90,260.10
+88,Domingo,16:23:14.767766,Jaba Plástica Azul,5,26.00,130.00
+93,Miércoles,16:23:15.492183,Jaba Apilable Blanca,9,29.99,269.91
+93,Miércoles,16:23:15.492183,Jaba para Frutas,5,27.40,137.00
+98,Miércoles,09:30:00,Producto A,6,25.50,153.00
+98,Miércoles,09:30:00,Jaba con Tapa,14,35.00,490.00
+98,Miércoles,09:30:00,Jaba Plástica Roja,11,25.50,280.50
+102,Sábado,16:23:17.246214,Jaba para Frutas,3,27.40,82.20
+102,Sábado,16:23:17.246214,Jaba con Tapa,11,35.00,385.00
+102,Sábado,16:23:17.246214,Jaba Frutera Grande,5,28.90,144.50
+106,Jueves,16:23:18.285397,Jaba para Frutas,17,27.40,465.80
+106,Jueves,16:23:18.285397,Jaba sin Tapa,11,24.75,272.25
+106,Jueves,16:23:18.285397,Jaba con Tapa,9,35.00,315.00
+108,Domingo,16:23:18.619848,Jaba Apilable Blanca,8,29.99,239.92
+108,Domingo,16:23:18.619848,Jaba Plástica Roja,12,25.50,306.00
+109,Miércoles,16:23:18.744853,Jaba Plástica Roja,15,25.50,382.50
+110,Viernes,16:23:18.807351,Jaba para Frutas,9,27.40,246.60
+110,Viernes,16:23:18.807351,Jaba Frutera Grande,17,28.90,491.30
+110,Viernes,16:23:18.807351,Jaba con Tapa,11,35.00,385.00
+112,Martes,16:23:19.229204,Jaba con Tapa,9,35.00,315.00
+115,Miércoles,09:30:00,Producto A,5,25.50,127.50
+115,Miércoles,09:30:00,Jaba Plástica Roja,14,25.50,357.00
+115,Miércoles,09:30:00,Jaba Pescadera Negra,12,32.10,385.20
+116,Domingo,16:23:19.941309,Jaba Pescadera Negra,17,32.10,545.70
+119,Martes,16:33:37.230151,Jaba Plástica Roja,5,25.50,127.50
+122,Domingo,16:33:37.796968,Jaba Pescadera Negra,1,32.10,32.10
+122,Domingo,16:33:37.796968,Jaba con Tapa,16,35.00,560.00
+122,Domingo,16:33:37.796968,Jaba Plástica Roja,2,25.50,51.00
+127,Lunes,16:33:39.006763,Jaba Apilable Blanca,19,29.99,569.81
+127,Lunes,16:33:39.006763,Jaba Apilable Blanca,20,29.99,599.80
+127,Lunes,16:33:39.006763,Jaba con Tapa,8,35.00,280.00
+131,Sábado,16:33:39.647494,Jaba Plástica Roja,2,25.50,51.00
+131,Sábado,16:33:39.647494,Jaba con Tapa,7,35.00,245.00
+131,Sábado,16:33:39.647494,Jaba Frutera Grande,4,28.90,115.60
+133,Viernes,16:33:39.991225,Jaba Industrial Reforzada,12,30.75,369.00
+133,Viernes,16:33:39.991225,Jaba Industrial Reforzada,19,30.75,584.25
+133,Viernes,16:33:39.991225,Jaba sin Tapa,19,24.75,470.25
+135,Jueves,16:33:40.229992,Jaba con Tapa,5,35.00,175.00
+135,Jueves,16:33:40.229992,Jaba Plástica Azul,4,26.00,104.00
+137,Lunes,16:33:40.573883,Jaba Industrial Reforzada,17,30.75,522.75
+137,Lunes,16:33:40.573883,Jaba Plástica Roja,16,25.50,408.00
+137,Lunes,16:33:40.573883,Jaba Industrial Reforzada,11,30.75,338.25
+140,Miércoles,09:30:00,Jaba Apilable Blanca,4,29.99,119.96
+140,Miércoles,09:30:00,Jaba Plástica Azul,11,26.00,286.00
+140,Miércoles,09:30:00,Producto A,20,25.50,510.00
+143,Viernes,16:33:42.179976,Jaba Apilable Blanca,19,29.99,569.81
+143,Viernes,16:33:42.179976,Jaba con Tapa,2,35.00,70.00
+144,Sábado,16:33:42.323416,Jaba sin Tapa,8,24.75,198.00
+144,Sábado,16:33:42.323416,Jaba con Tapa,10,35.00,350.00
+145,Miércoles,09:30:00,Producto A,3,25.50,76.50
+145,Miércoles,09:30:00,Jaba Plástica Azul,17,26.00,442.00
+145,Miércoles,09:30:00,Jaba Industrial Reforzada,14,30.75,430.50
+150,Sábado,16:33:43.765530,Jaba Pescadera Negra,6,32.10,192.60
+150,Sábado,16:33:43.765530,Jaba Industrial Reforzada,5,30.75,153.75
+151,Lunes,16:33:44.135025,Jaba Plástica Azul,4,26.00,104.00
+152,Miércoles,09:30:00,Producto A,9,25.50,229.50
+152,Miércoles,09:30:00,Jaba con Tapa,7,35.00,245.00
+152,Miércoles,09:30:00,Jaba con Tapa,9,35.00,315.00
+155,Domingo,16:33:45.992838,Jaba Plástica Azul,10,26.00,260.00
+155,Domingo,16:33:45.992838,Jaba Plástica Azul,8,26.00,208.00
+155,Domingo,16:33:45.992838,Jaba Industrial Reforzada,13,30.75,399.75
+158,Viernes,16:33:46.732365,Jaba Industrial Reforzada,8,30.75,246.00
+166,Miércoles,16:33:48.290196,Jaba Industrial Reforzada,5,30.75,153.75
+166,Miércoles,16:33:48.290196,Jaba Pescadera Negra,11,32.10,353.10
+176,Martes,16:33:53.640963,Jaba Plástica Azul,13,26.00,338.00
+178,Lunes,16:33:54.646873,Jaba Apilable Blanca,7,29.99,209.93
+178,Lunes,16:33:54.646873,Jaba Plástica Roja,19,25.50,484.50
+179,Jueves,16:33:54.990614,Jaba Pescadera Negra,9,32.10,288.90
+180,Martes,16:33:55.367294,Jaba Plástica Azul,15,26.00,390.00
+180,Martes,16:33:55.367294,Jaba Plástica Roja,13,25.50,331.50
+181,Miércoles,09:30:00,Producto A,10,25.50,255.00
+181,Miércoles,09:30:00,Jaba Industrial Reforzada,5,30.75,153.75
+191,Lunes,16:33:58.487511,Jaba Frutera Grande,8,28.90,231.20
+195,Miércoles,09:30:00,Producto A,2,25.50,51.00
+195,Miércoles,09:30:00,Jaba Apilable Blanca,20,29.99,599.80
+195,Miércoles,09:30:00,Jaba Pescadera Negra,20,32.10,642.00
+196,Miércoles,16:33:59.539975,Jaba sin Tapa,4,24.75,99.00
+196,Miércoles,16:33:59.539975,Jaba Plástica Azul,8,26.00,208.00
+196,Miércoles,16:33:59.539975,Jaba Plástica Roja,8,25.50,204.00
+199,Sábado,16:34:00.542680,Jaba Pescadera Negra,13,32.10,417.30
+199,Sábado,16:34:00.542680,Jaba Pescadera Negra,7,32.10,224.70
+199,Sábado,16:34:00.542680,Jaba Plástica Roja,1,25.50,25.50
+200,Miércoles,09:30:00,Producto A,4,25.50,102.00
+200,Miércoles,09:30:00,Jaba Plástica Roja,4,25.50,102.00
+200,Miércoles,09:30:00,Producto A,14,25.50,357.00
+207,Miércoles,09:30:00,Jaba sin Tapa,13,24.75,321.75
+207,Miércoles,09:30:00,Producto A,8,25.50,204.00
+207,Miércoles,09:30:00,Jaba Industrial Reforzada,12,30.75,369.00
+210,Domingo,16:34:03.933295,Jaba Plástica Roja,4,25.50,102.00
+210,Domingo,16:34:03.933295,Jaba Plástica Roja,6,25.50,153.00
+215,Domingo,16:34:05.232452,Jaba Apilable Blanca,8,29.99,239.92
+215,Domingo,16:34:05.232452,Jaba sin Tapa,4,24.75,99.00
+215,Domingo,16:34:05.232452,Jaba Apilable Blanca,19,29.99,569.81
+218,Jueves,16:34:06.830980,Jaba con Tapa,1,35.00,35.00
+218,Jueves,16:34:06.830980,Jaba con Tapa,17,35.00,595.00
+218,Jueves,16:34:06.830980,Jaba Plástica Azul,18,26.00,468.00
+220,Martes,17:02:25.212000,Jaba Apilable Blanca,11,29.99,329.89
+220,Martes,17:02:25.212000,Jaba para Frutas,10,27.40,274.00
+231,Miércoles,17:02:27.078075,Jaba Frutera Grande,18,28.90,520.20
+231,Miércoles,17:02:27.078075,Jaba Pescadera Negra,7,32.10,224.70
+235,Domingo,17:02:28.284632,Jaba con Tapa,5,35.00,175.00
+235,Domingo,17:02:28.284632,Jaba Plástica Roja,8,25.50,204.00
+235,Domingo,17:02:28.284632,Jaba Plástica Azul,17,26.00,442.00
+240,Miércoles,17:02:29.996762,Jaba con Tapa,11,35.00,385.00
+240,Miércoles,17:02:29.996762,Jaba Apilable Blanca,17,29.99,509.83
+240,Miércoles,17:02:29.996762,Jaba para Frutas,17,27.40,465.80
+241,Viernes,17:02:30.106116,Jaba con Tapa,16,35.00,560.00
+241,Viernes,17:02:30.106116,Jaba para Frutas,2,27.40,54.80
+244,Miércoles,09:30:00,Jaba sin Tapa,14,24.75,346.50
+244,Miércoles,09:30:00,Producto A,19,25.50,484.50
+245,Domingo,17:02:30.889580,Jaba con Tapa,2,35.00,70.00
+245,Domingo,17:02:30.889580,Jaba Pescadera Negra,10,32.10,321.00
+247,Martes,17:02:31.312805,Jaba sin Tapa,19,24.75,470.25
+247,Martes,17:02:31.312805,Jaba Apilable Blanca,2,29.99,59.98
+250,Miércoles,09:30:00,Jaba Industrial Reforzada,14,30.75,430.50
+250,Miércoles,09:30:00,Producto A,13,25.50,331.50
+252,Lunes,17:02:32.213387,Jaba Pescadera Negra,7,32.10,224.70
+256,Lunes,17:02:32.589450,Jaba Frutera Grande,3,28.90,86.70
+258,Viernes,17:02:32.771650,Jaba Pescadera Negra,13,32.10,417.30
+260,Miércoles,09:30:00,Producto A,11,25.50,280.50
+260,Miércoles,09:30:00,Jaba Industrial Reforzada,13,30.75,399.75
+262,Sábado,17:02:33.545925,Jaba con Tapa,2,35.00,70.00
+262,Sábado,17:02:33.545925,Producto A,12,25.50,306.00
+263,Miércoles,17:02:33.838501,Jaba Industrial Reforzada,5,30.75,153.75
+263,Miércoles,17:02:33.838501,Jaba Frutera Grande,11,28.90,317.90
+263,Miércoles,17:02:33.838501,Jaba Plástica Azul,10,26.00,260.00
+269,Lunes,17:02:34.660348,Jaba Plástica Azul,12,26.00,312.00
+269,Lunes,17:02:34.660348,Jaba Frutera Grande,14,28.90,404.60
+269,Lunes,17:02:34.660348,Jaba Plástica Roja,1,25.50,25.50
+272,Jueves,17:02:35.491457,Jaba Apilable Blanca,15,29.99,449.85
+272,Jueves,17:02:35.491457,Jaba Pescadera Negra,7,32.10,224.70
+272,Jueves,17:02:35.491457,Jaba para Frutas,5,27.40,137.00
+273,Sábado,17:02:35.725819,Jaba sin Tapa,3,24.75,74.25
+274,Lunes,17:02:35.846618,Jaba sin Tapa,8,24.75,198.00
+274,Lunes,17:02:35.846618,Jaba Plástica Roja,10,25.50,255.00
+275,Lunes,17:02:36.065351,Jaba para Frutas,12,27.40,328.80
+279,Miércoles,17:02:36.583138,Producto A,4,25.50,102.00
+279,Miércoles,17:02:36.583138,Jaba para Frutas,19,27.40,520.60
+279,Miércoles,17:02:36.583138,Jaba Industrial Reforzada,9,30.75,276.75
+280,Sábado,17:02:37.007474,Jaba para Frutas,4,27.40,109.60
+281,Lunes,17:02:37.101219,Jaba Plástica Azul,12,26.00,312.00
+283,Lunes,17:02:37.241832,Jaba Plástica Azul,9,26.00,234.00
+286,Lunes,17:02:37.747324,Jaba sin Tapa,2,24.75,49.50
+286,Lunes,17:02:37.747324,Producto A,17,25.50,433.50
+287,Sábado,17:02:37.841081,Jaba Plástica Azul,7,26.00,182.00
+287,Sábado,17:02:37.841081,Jaba sin Tapa,18,24.75,445.50
+287,Sábado,17:02:37.841081,Jaba Apilable Blanca,14,29.99,419.86
+290,Sábado,17:02:38.291918,Jaba Pescadera Negra,5,32.10,160.50
+290,Sábado,17:02:38.291918,Jaba Apilable Blanca,20,29.99,599.80
+291,Martes,17:02:38.684803,Jaba Frutera Grande,2,28.90,57.80
+291,Martes,17:02:38.684803,Jaba Plástica Azul,10,26.00,260.00
+291,Martes,17:02:38.684803,Jaba Frutera Grande,19,28.90,549.10
+300,Miércoles,17:02:40.443437,Jaba con Tapa,5,35.00,175.00
+300,Miércoles,17:02:40.443437,Jaba Pescadera Negra,5,32.10,160.50
+300,Miércoles,17:02:40.443437,Jaba Plástica Azul,11,26.00,286.00
+302,Lunes,17:02:40.817788,Jaba Frutera Grande,8,28.90,231.20
+304,Martes,17:02:41.020897,Jaba Plástica Roja,4,25.50,102.00
+308,Sábado,17:02:42.119529,Jaba Apilable Blanca,17,29.99,509.83
+308,Sábado,17:02:42.119529,Jaba Apilable Blanca,14,29.99,419.86
+308,Sábado,17:02:42.119529,Jaba con Tapa,18,35.00,630.00
+309,Lunes,17:02:42.453568,Jaba Frutera Grande,1,28.90,28.90
+309,Lunes,17:02:42.453568,Jaba Plástica Roja,18,25.50,459.00
+309,Lunes,17:02:42.453568,Jaba Plástica Azul,4,26.00,104.00
+310,Jueves,17:02:42.679757,Jaba Plástica Roja,1,25.50,25.50
+310,Jueves,17:02:42.679757,Jaba Industrial Reforzada,1,30.75,30.75
+312,Viernes,17:02:42.950698,Jaba sin Tapa,10,24.75,247.50
+312,Viernes,17:02:42.950698,Jaba Frutera Grande,6,28.90,173.40
+312,Viernes,17:02:42.950698,Jaba sin Tapa,14,24.75,346.50
+315,Martes,17:02:43.473828,Jaba para Frutas,17,27.40,465.80
+315,Martes,17:02:43.473828,Jaba Apilable Blanca,8,29.99,239.92
+315,Martes,17:02:43.473828,Jaba Apilable Blanca,2,29.99,59.98
+316,Domingo,17:02:43.892808,Jaba Plástica Azul,3,26.00,78.00
+317,Viernes,17:02:44.189650,Jaba con Tapa,18,35.00,630.00
+317,Viernes,17:02:44.189650,Jaba Apilable Blanca,5,29.99,149.95
+318,Miércoles,17:02:44.379392,Jaba Pescadera Negra,10,32.10,321.00
+318,Miércoles,17:02:44.379392,Jaba Apilable Blanca,14,29.99,419.86
+324,Martes,17:03:51.401354,Jaba Pescadera Negra,16,32.10,513.60
+324,Martes,17:03:51.401354,Jaba Plástica Azul,6,26.00,156.00
+324,Martes,17:03:51.401354,Jaba Industrial Reforzada,4,30.75,123.00
+328,Lunes,17:03:51.927092,Jaba con Tapa,15,35.00,525.00
+328,Lunes,17:03:51.927092,Jaba para Frutas,17,27.40,465.80
+328,Lunes,17:03:51.927092,Jaba Plástica Roja,10,25.50,255.00
+330,Martes,17:03:52.435994,Jaba Industrial Reforzada,18,30.75,553.50
+330,Martes,17:03:52.435994,Jaba Pescadera Negra,13,32.10,417.30
+344,Miércoles,17:03:54.741928,Jaba Apilable Blanca,17,29.99,509.83
+344,Miércoles,17:03:54.741928,Jaba sin Tapa,20,24.75,495.00
+344,Miércoles,17:03:54.741928,Jaba con Tapa,12,35.00,420.00
+345,Jueves,17:03:55.102468,Jaba Apilable Blanca,7,29.99,209.93
+345,Jueves,17:03:55.102468,Producto A,17,25.50,433.50
+356,Jueves,17:03:57.032312,Producto A,19,25.50,484.50
+356,Jueves,17:03:57.032312,Jaba Frutera Grande,13,28.90,375.70
+356,Jueves,17:03:57.032312,Jaba Frutera Grande,9,28.90,260.10
+358,Viernes,17:03:57.410498,Jaba con Tapa,4,35.00,140.00
+358,Viernes,17:03:57.410498,Jaba sin Tapa,15,24.75,371.25
+359,Sábado,17:03:57.526387,Producto A,10,25.50,255.00
+359,Sábado,17:03:57.526387,Jaba Plástica Roja,16,25.50,408.00
+365,Domingo,17:03:58.692238,Jaba Frutera Grande,3,28.90,86.70
+365,Domingo,17:03:58.692238,Producto A,5,25.50,127.50
+369,Lunes,17:03:59.863514,Jaba Frutera Grande,13,28.90,375.70
+369,Lunes,17:03:59.863514,Jaba Pescadera Negra,17,32.10,545.70
+369,Lunes,17:03:59.863514,Jaba Frutera Grande,6,28.90,173.40
+370,Lunes,17:04:00.185408,Jaba Pescadera Negra,1,32.10,32.10
+370,Lunes,17:04:00.185408,Jaba para Frutas,18,27.40,493.20
+370,Lunes,17:04:00.185408,Jaba Frutera Grande,6,28.90,173.40
+371,Domingo,17:04:00.544758,Jaba Frutera Grande,9,28.90,260.10
+376,Jueves,17:04:01.084176,Jaba con Tapa,14,35.00,490.00
+376,Jueves,17:04:01.084176,Jaba Industrial Reforzada,10,30.75,307.50
+377,Domingo,17:04:01.188808,Jaba sin Tapa,2,24.75,49.50
+378,Miércoles,17:04:01.470053,Jaba Pescadera Negra,15,32.10,481.50
+379,Domingo,17:04:01.847269,Jaba Apilable Blanca,18,29.99,539.82
+379,Domingo,17:04:01.847269,Producto A,16,25.50,408.00
+381,Miércoles,17:04:02.144664,Producto A,10,25.50,255.00
+381,Miércoles,17:04:02.144664,Jaba Frutera Grande,12,28.90,346.80
+381,Miércoles,17:04:02.144664,Jaba Plástica Roja,13,25.50,331.50
+385,Domingo,17:04:03.213637,Jaba sin Tapa,18,24.75,445.50
+385,Domingo,17:04:03.213637,Jaba Frutera Grande,6,28.90,173.40
+386,Sábado,17:04:03.307177,Jaba Industrial Reforzada,16,30.75,492.00
+386,Sábado,17:04:03.307177,Jaba Frutera Grande,7,28.90,202.30
+386,Sábado,17:04:03.307177,Jaba Frutera Grande,14,28.90,404.60
+388,Sábado,17:04:03.791099,Jaba Industrial Reforzada,12,30.75,369.00
+388,Sábado,17:04:03.791099,Jaba sin Tapa,6,24.75,148.50
+389,Domingo,17:04:03.903195,Jaba Pescadera Negra,6,32.10,192.60
+389,Domingo,17:04:03.903195,Jaba Plástica Roja,3,25.50,76.50
+389,Domingo,17:04:03.903195,Jaba Industrial Reforzada,18,30.75,553.50
+395,Domingo,17:04:04.638678,Producto A,14,25.50,357.00
+396,Viernes,17:04:04.748044,Jaba Plástica Azul,17,26.00,442.00
+396,Viernes,17:04:04.748044,Jaba para Frutas,11,27.40,301.40
+396,Viernes,17:04:04.748044,Producto A,5,25.50,127.50
+397,Jueves,17:04:04.922284,Jaba para Frutas,7,27.40,191.80
+397,Jueves,17:04:04.922284,Jaba sin Tapa,11,24.75,272.25
+399,Lunes,17:04:05.518260,Jaba con Tapa,19,35.00,665.00
+399,Lunes,17:04:05.518260,Jaba con Tapa,13,35.00,455.00
+399,Lunes,17:04:05.518260,Jaba Pescadera Negra,5,32.10,160.50
+404,Lunes,17:04:06.507019,Jaba Pescadera Negra,17,32.10,545.70
+404,Lunes,17:04:06.507019,Jaba Frutera Grande,8,28.90,231.20
+404,Lunes,17:04:06.507019,Jaba Frutera Grande,1,28.90,28.90
+407,Sábado,17:04:07.117722,Jaba Pescadera Negra,18,32.10,577.80
+407,Sábado,17:04:07.117722,Jaba Apilable Blanca,11,29.99,329.89
+407,Sábado,17:04:07.117722,Jaba Frutera Grande,6,28.90,173.40
+410,Domingo,17:04:07.862285,Producto A,5,25.50,127.50
+410,Domingo,17:04:07.862285,Jaba sin Tapa,18,24.75,445.50
+411,Domingo,17:04:07.989322,Jaba Plástica Azul,1,26.00,26.00
+411,Domingo,17:04:07.989322,Jaba Industrial Reforzada,10,30.75,307.50
+414,Sábado,17:04:08.538192,Jaba Apilable Blanca,2,29.99,59.98
+414,Sábado,17:04:08.538192,Jaba Plástica Azul,10,26.00,260.00
+414,Sábado,17:04:08.538192,Jaba Pescadera Negra,17,32.10,545.70
+416,Domingo,17:04:08.881041,Jaba Apilable Blanca,12,29.99,359.88
+416,Domingo,17:04:08.881041,Jaba con Tapa,19,35.00,665.00
+416,Domingo,17:04:08.881041,Jaba Plástica Roja,11,25.50,280.50
+422,Sábado,17:04:33.182746,Jaba Frutera Grande,19,28.90,549.10
+425,Lunes,17:04:33.454503,Jaba para Frutas,9,27.40,246.60
+427,Domingo,17:04:33.923237,Jaba Industrial Reforzada,8,30.75,246.00
+429,Miércoles,17:04:34.175238,Jaba para Frutas,7,27.40,191.80
+431,Miércoles,17:04:34.456471,Jaba Industrial Reforzada,10,30.75,307.50
+431,Miércoles,17:04:34.456471,Jaba Industrial Reforzada,18,30.75,553.50
+431,Miércoles,17:04:34.456471,Jaba Plástica Azul,6,26.00,156.00
+435,Sábado,17:04:35.798233,Jaba Plástica Roja,19,25.50,484.50
+435,Sábado,17:04:35.798233,Jaba Plástica Roja,19,25.50,484.50
+435,Sábado,17:04:35.798233,Producto A,6,25.50,153.00
+436,Miércoles,17:04:36.016982,Jaba para Frutas,1,27.40,27.40
+436,Miércoles,17:04:36.016982,Jaba Industrial Reforzada,3,30.75,92.25
+436,Miércoles,17:04:36.016982,Producto A,10,25.50,255.00
+437,Sábado,17:04:36.213275,Jaba Apilable Blanca,17,29.99,509.83
+437,Sábado,17:04:36.213275,Producto A,16,25.50,408.00
+437,Sábado,17:04:36.213275,Jaba con Tapa,9,35.00,315.00
+439,Lunes,17:04:36.510130,Jaba sin Tapa,20,24.75,495.00
+439,Lunes,17:04:36.510130,Jaba Apilable Blanca,6,29.99,179.94
+440,Jueves,17:04:36.631743,Jaba Pescadera Negra,13,32.10,417.30
+440,Jueves,17:04:36.631743,Jaba Apilable Blanca,7,29.99,209.93
+442,Jueves,17:04:37.342784,Jaba Pescadera Negra,11,32.10,353.10
+442,Jueves,17:04:37.342784,Producto A,1,25.50,25.50
+448,Lunes,17:04:38.284801,Jaba sin Tapa,12,24.75,297.00
+450,Jueves,17:04:39.121124,Jaba para Frutas,2,27.40,54.80
+450,Jueves,17:04:39.121124,Jaba Frutera Grande,14,28.90,404.60
+452,Jueves,17:04:39.647572,Jaba con Tapa,18,35.00,630.00
+456,Lunes,17:04:40.370849,Jaba para Frutas,20,27.40,548.00
+457,Viernes,17:04:40.464590,Jaba Plástica Azul,3,26.00,78.00
+458,Lunes,17:04:40.527085,Jaba Frutera Grande,14,28.90,404.60
+458,Lunes,17:04:40.527085,Jaba Apilable Blanca,4,29.99,119.96
+467,Jueves,17:04:42.628786,Producto A,13,25.50,331.50
+467,Jueves,17:04:42.628786,Jaba Plástica Azul,18,26.00,468.00
+468,Domingo,17:04:42.878771,Jaba Plástica Roja,17,25.50,433.50
+475,Jueves,17:04:44.259546,Jaba para Frutas,17,27.40,465.80
+481,Jueves,17:04:45.170201,Jaba sin Tapa,16,24.75,396.00
+485,Sábado,17:04:46.044428,Jaba Apilable Blanca,7,29.99,209.93
+489,Martes,17:04:46.658119,Jaba para Frutas,9,27.40,246.60
+489,Martes,17:04:46.658119,Jaba Apilable Blanca,5,29.99,149.95
+490,Miércoles,17:04:46.787377,Jaba Plástica Azul,12,26.00,312.00
+490,Miércoles,17:04:46.787377,Producto A,15,25.50,382.50
+501,Domingo,17:04:49.730058,Jaba Pescadera Negra,5,32.10,160.50
+501,Domingo,17:04:49.730058,Producto A,9,25.50,229.50
+505,Martes,17:04:50.460818,Jaba Pescadera Negra,13,32.10,417.30
+505,Martes,17:04:50.460818,Producto A,14,25.50,357.00
+506,Martes,17:04:50.610262,Producto A,18,25.50,459.00
+506,Martes,17:04:50.610262,Jaba Industrial Reforzada,13,30.75,399.75
+509,Jueves,17:04:51.355383,Jaba Frutera Grande,7,28.90,202.30
+509,Jueves,17:04:51.355383,Jaba Industrial Reforzada,19,30.75,584.25
+510,Sábado,17:04:51.499522,Jaba Industrial Reforzada,4,30.75,123.00
+512,Sábado,17:04:51.842024,Jaba Frutera Grande,3,28.90,86.70
+514,Lunes,17:04:52.138886,Jaba Apilable Blanca,10,29.99,299.90
+514,Lunes,17:04:52.138886,Jaba sin Tapa,12,24.75,297.00
+515,Miércoles,17:04:52.248254,Jaba Industrial Reforzada,5,30.75,153.75
+515,Miércoles,17:04:52.248254,Jaba Apilable Blanca,15,29.99,449.85
+516,Domingo,17:04:52.413773,Jaba Industrial Reforzada,3,30.75,92.25
+516,Domingo,17:04:52.413773,Jaba Plástica Azul,16,26.00,416.00
+516,Domingo,17:04:52.413773,Jaba con Tapa,20,35.00,700.00
+517,Martes,17:04:52.769636,Jaba sin Tapa,16,24.75,396.00
+520,Sábado,17:08:29.513053,Jaba con Tapa,7,35.00,245.00
+520,Sábado,17:08:29.513053,Jaba Plástica Roja,12,25.50,306.00
+521,Domingo,17:08:29.621814,Jaba con Tapa,3,35.00,105.00
+521,Domingo,17:08:29.621814,Jaba sin Tapa,3,24.75,74.25
+521,Domingo,17:08:29.621814,Jaba para Frutas,2,27.40,54.80
+522,Miércoles,17:08:29.833656,Jaba Apilable Blanca,4,29.99,119.96
+523,Martes,17:08:29.943021,Jaba Plástica Azul,9,26.00,234.00
+523,Martes,17:08:29.943021,Producto A,12,25.50,306.00
+523,Martes,17:08:29.943021,Jaba con Tapa,19,35.00,665.00
+526,Sábado,17:08:30.314575,Jaba para Frutas,9,27.40,246.60
+526,Sábado,17:08:30.314575,Jaba Plástica Azul,10,26.00,260.00
+532,Miércoles,17:08:31.714047,Jaba Plástica Azul,7,26.00,182.00
+532,Miércoles,17:08:31.714047,Jaba Industrial Reforzada,4,30.75,123.00
+532,Miércoles,17:08:31.714047,Jaba con Tapa,12,35.00,420.00
+533,Lunes,17:08:31.851120,Jaba para Frutas,11,27.40,301.40
+540,Martes,17:08:33.839297,Jaba Plástica Azul,19,26.00,494.00
+540,Martes,17:08:33.839297,Jaba para Frutas,15,27.40,411.00
+540,Martes,17:08:33.839297,Jaba Industrial Reforzada,19,30.75,584.25
+541,Martes,17:08:34.181464,Producto A,12,25.50,306.00
+541,Martes,17:08:34.181464,Jaba sin Tapa,5,24.75,123.75
+545,Miércoles,17:08:34.642948,Jaba Plástica Azul,7,26.00,182.00
+545,Miércoles,17:08:34.642948,Jaba con Tapa,10,35.00,350.00
+551,Domingo,17:08:36.557104,Jaba Plástica Azul,8,26.00,208.00
+551,Domingo,17:08:36.557104,Jaba Pescadera Negra,10,32.10,321.00
+552,Jueves,17:08:36.807086,Jaba Industrial Reforzada,19,30.75,584.25
+552,Jueves,17:08:36.807086,Jaba sin Tapa,14,24.75,346.50
+552,Jueves,17:08:36.807086,Jaba Frutera Grande,13,28.90,375.70
+553,Sábado,17:08:36.978949,Jaba Industrial Reforzada,17,30.75,522.75
+554,Jueves,17:08:37.139578,Jaba Plástica Roja,13,25.50,331.50
+555,Miércoles,17:08:37.358313,Jaba para Frutas,20,27.40,548.00
+558,Jueves,17:08:37.967812,Jaba Apilable Blanca,5,29.99,149.95
+558,Jueves,17:08:37.967812,Jaba Industrial Reforzada,16,30.75,492.00
+559,Miércoles,17:08:38.079552,Jaba Frutera Grande,6,28.90,173.40
+559,Miércoles,17:08:38.079552,Jaba Frutera Grande,18,28.90,520.20
+559,Miércoles,17:08:38.079552,Jaba Frutera Grande,14,28.90,404.60
+562,Miércoles,17:08:38.501407,Jaba Plástica Azul,11,26.00,286.00
+562,Miércoles,17:08:38.501407,Jaba para Frutas,3,27.40,82.20
+562,Miércoles,17:08:38.501407,Jaba Industrial Reforzada,13,30.75,399.75
+566,Lunes,17:08:39.460021,Jaba Industrial Reforzada,7,30.75,215.25
+569,Sábado,17:08:40.119499,Jaba Plástica Azul,1,26.00,26.00
+569,Sábado,17:08:40.119499,Jaba Pescadera Negra,6,32.10,192.60
+574,Sábado,17:08:40.603028,Producto A,5,25.50,127.50
+574,Sábado,17:08:40.603028,Jaba Plástica Roja,11,25.50,280.50
+574,Sábado,17:08:40.603028,Jaba para Frutas,17,27.40,465.80
+575,Domingo,17:08:40.819019,Jaba Apilable Blanca,3,29.99,89.97
+575,Domingo,17:08:40.819019,Jaba Frutera Grande,10,28.90,289.00
+575,Domingo,17:08:40.819019,Jaba Apilable Blanca,9,29.99,269.91
+576,Miércoles,17:08:41.684576,Jaba Plástica Roja,7,25.50,178.50
+576,Miércoles,17:08:41.684576,Jaba para Frutas,17,27.40,465.80
+580,Lunes,17:08:42.183434,Producto A,3,25.50,76.50
+580,Lunes,17:08:42.183434,Jaba Frutera Grande,3,28.90,86.70
+580,Lunes,17:08:42.183434,Jaba Apilable Blanca,12,29.99,359.88
+582,Miércoles,17:08:42.767311,Jaba para Frutas,8,27.40,219.20
+582,Miércoles,17:08:42.767311,Jaba Frutera Grande,2,28.90,57.80
+582,Miércoles,17:08:42.767311,Jaba con Tapa,8,35.00,280.00
+583,Viernes,17:08:42.957007,Jaba Apilable Blanca,19,29.99,569.81
+583,Viernes,17:08:42.957007,Jaba para Frutas,14,27.40,383.60
+585,Domingo,17:08:43.372927,Jaba sin Tapa,3,24.75,74.25
+585,Domingo,17:08:43.372927,Jaba Plástica Azul,8,26.00,208.00
+585,Domingo,17:08:43.372927,Jaba sin Tapa,11,24.75,272.25
+586,Viernes,17:08:43.521839,Jaba para Frutas,4,27.40,109.60
+586,Viernes,17:08:43.521839,Jaba Plástica Azul,12,26.00,312.00
+586,Viernes,17:08:43.521839,Jaba Pescadera Negra,8,32.10,256.80
+587,Lunes,17:08:43.709329,Producto A,8,25.50,204.00
+587,Lunes,17:08:43.709329,Jaba Plástica Roja,12,25.50,306.00
+591,Miércoles,17:08:44.128284,Jaba Plástica Roja,18,25.50,459.00
+591,Miércoles,17:08:44.128284,Jaba Frutera Grande,14,28.90,404.60
+595,Lunes,17:08:45.654721,Producto A,10,25.50,255.00
+595,Lunes,17:08:45.654721,Jaba Plástica Azul,19,26.00,494.00
+598,Domingo,17:08:46.047554,Jaba Industrial Reforzada,3,30.75,92.25
+598,Domingo,17:08:46.047554,Producto A,17,25.50,433.50
+599,Domingo,17:08:46.203793,Producto A,3,25.50,76.50
+605,Miércoles,17:08:47.694545,Jaba Industrial Reforzada,7,30.75,215.25
+605,Miércoles,17:08:47.694545,Jaba Industrial Reforzada,3,30.75,92.25
+608,Jueves,17:08:48.140749,Producto A,8,25.50,204.00
+608,Jueves,17:08:48.140749,Jaba Industrial Reforzada,1,30.75,30.75
+610,Domingo,17:08:48.728632,Jaba Pescadera Negra,1,32.10,32.10
+610,Domingo,17:08:48.728632,Jaba Industrial Reforzada,14,30.75,430.50
+610,Domingo,17:08:48.728632,Jaba Plástica Azul,1,26.00,26.00
+613,Miércoles,17:08:49.451701,Jaba sin Tapa,13,24.75,321.75
+613,Miércoles,17:08:49.451701,Jaba Apilable Blanca,19,29.99,569.81
+613,Miércoles,17:08:49.451701,Jaba Pescadera Negra,18,32.10,577.80
+614,Viernes,17:08:49.576689,Jaba Apilable Blanca,20,29.99,599.80
+614,Viernes,17:08:49.576689,Jaba Plástica Azul,4,26.00,104.00
+614,Viernes,17:08:49.576689,Producto A,3,25.50,76.50
+617,Miércoles,17:08:50.062259,Producto A,17,25.50,433.50
+618,Lunes,17:08:50.485486,Jaba Plástica Roja,2,25.50,51.00
+620,Miércoles,17:09:17.356197,Producto A,3,25.50,76.50
+626,Miércoles,17:09:18.705685,Jaba Plástica Azul,14,26.00,364.00
+626,Miércoles,17:09:18.705685,Jaba Plástica Roja,2,25.50,51.00
+626,Miércoles,17:09:18.705685,Producto A,11,25.50,280.50
+627,Sábado,17:09:18.877546,Jaba Plástica Azul,19,26.00,494.00
+627,Sábado,17:09:18.877546,Jaba Plástica Azul,8,26.00,208.00
+629,Domingo,17:09:19.178666,Producto A,12,25.50,306.00
+630,Jueves,17:09:19.270501,Jaba Industrial Reforzada,5,30.75,153.75
+632,Lunes,17:09:19.819664,Jaba Industrial Reforzada,6,30.75,184.50
+632,Lunes,17:09:19.819664,Jaba Frutera Grande,8,28.90,231.20
+632,Lunes,17:09:19.819664,Jaba Plástica Roja,7,25.50,178.50
+637,Lunes,17:09:20.727007,Jaba Frutera Grande,6,28.90,173.40
+638,Viernes,17:09:20.840819,Jaba Frutera Grande,7,28.90,202.30
+638,Viernes,17:09:20.840819,Jaba Frutera Grande,20,28.90,578.00
+640,Viernes,17:09:21.043930,Jaba Frutera Grande,11,28.90,317.90
+642,Sábado,17:09:21.347985,Jaba Plástica Roja,17,25.50,433.50
+642,Sábado,17:09:21.347985,Jaba Plástica Azul,14,26.00,364.00
+642,Sábado,17:09:21.347985,Jaba Plástica Azul,10,26.00,260.00
+644,Miércoles,17:09:22.186937,Jaba Industrial Reforzada,10,30.75,307.50
+644,Miércoles,17:09:22.186937,Producto A,1,25.50,25.50
+648,Jueves,17:09:22.691191,Jaba Plástica Azul,15,26.00,390.00
+650,Lunes,17:09:23.144602,Jaba Plástica Roja,5,25.50,127.50
+650,Lunes,17:09:23.144602,Jaba Plástica Roja,15,25.50,382.50
+651,Domingo,17:09:23.378948,Jaba Frutera Grande,19,28.90,549.10
+651,Domingo,17:09:23.378948,Jaba Industrial Reforzada,15,30.75,461.25
+651,Domingo,17:09:23.378948,Jaba Industrial Reforzada,15,30.75,461.25
+653,Lunes,17:09:23.653815,Jaba Frutera Grande,9,28.90,260.10
+653,Lunes,17:09:23.653815,Jaba Plástica Azul,20,26.00,520.00
+654,Viernes,17:09:23.747575,Jaba Plástica Azul,13,26.00,338.00
+657,Sábado,17:09:24.509588,Producto A,8,25.50,204.00
+657,Sábado,17:09:24.509588,Jaba Industrial Reforzada,17,30.75,522.75
+657,Sábado,17:09:24.509588,Jaba Industrial Reforzada,16,30.75,492.00
+661,Domingo,17:09:25.089017,Jaba Frutera Grande,3,28.90,86.70
+665,Miércoles,17:09:25.593262,Jaba Plástica Azul,18,26.00,468.00
+667,Jueves,17:09:25.780751,Jaba Industrial Reforzada,12,30.75,369.00
+667,Jueves,17:09:25.780751,Jaba Plástica Roja,18,25.50,459.00
+674,Lunes,17:09:27.566724,Jaba Industrial Reforzada,17,30.75,522.75
+675,Jueves,17:09:27.694014,Jaba Plástica Azul,7,26.00,182.00
+675,Jueves,17:09:27.694014,Jaba Plástica Roja,2,25.50,51.00
+675,Jueves,17:09:27.694014,Jaba Industrial Reforzada,18,30.75,553.50
+678,Domingo,17:09:29.089139,Jaba Industrial Reforzada,16,30.75,492.00
+680,Domingo,17:09:29.496463,Producto A,3,25.50,76.50
+680,Domingo,17:09:29.496463,Jaba Frutera Grande,9,28.90,260.10
+682,Miércoles,17:09:29.763750,Jaba Industrial Reforzada,7,30.75,215.25
+682,Miércoles,17:09:29.763750,Producto A,4,25.50,102.00
+682,Miércoles,17:09:29.763750,Jaba Plástica Roja,18,25.50,459.00
+684,Sábado,17:09:30.344876,Jaba Plástica Azul,20,26.00,520.00
+686,Domingo,17:09:31.190811,Jaba Plástica Azul,19,26.00,494.00
+687,Viernes,17:09:31.490015,Jaba Industrial Reforzada,7,30.75,215.25
+687,Viernes,17:09:31.490015,Producto A,3,25.50,76.50
+689,Martes,17:09:31.701674,Producto A,5,25.50,127.50
+697,Lunes,17:09:33.561381,Jaba Industrial Reforzada,18,30.75,553.50
+697,Lunes,17:09:33.561381,Jaba Plástica Roja,5,25.50,127.50
+697,Lunes,17:09:33.561381,Jaba Plástica Roja,8,25.50,204.00
+699,Miércoles,17:09:34.006249,Jaba Plástica Roja,12,25.50,306.00
+699,Miércoles,17:09:34.006249,Jaba Frutera Grande,6,28.90,173.40
+708,Domingo,17:09:36.065803,Jaba Plástica Roja,1,25.50,25.50
+711,Lunes,17:09:36.397627,Jaba Frutera Grande,5,28.90,144.50
+711,Lunes,17:09:36.397627,Jaba Plástica Azul,4,26.00,104.00
+713,Viernes,17:09:37.159581,Jaba Plástica Roja,10,25.50,255.00
+713,Viernes,17:09:37.159581,Jaba Frutera Grande,15,28.90,433.50
+713,Viernes,17:09:37.159581,Producto A,3,25.50,76.50
+719,Miércoles,17:09:45.276458,Jaba Plástica Azul,15,26.00,390.00
+719,Miércoles,17:09:45.276458,Jaba Plástica Azul,5,26.00,130.00
+719,Miércoles,17:09:45.276458,Jaba Frutera Grande,14,28.90,404.60
+721,Jueves,17:09:45.517874,Jaba Plástica Roja,15,25.50,382.50
+727,Domingo,17:09:46.717346,Jaba Plástica Azul,1,26.00,26.00
+727,Domingo,17:09:46.717346,Jaba Frutera Grande,17,28.90,491.30
+730,Martes,17:09:47.456371,Producto A,16,25.50,408.00
+734,Martes,17:09:48.523249,Jaba Industrial Reforzada,15,30.75,461.25
+734,Martes,17:09:48.523249,Jaba Frutera Grande,18,28.90,520.20
+740,Sábado,17:09:49.446095,Jaba Industrial Reforzada,12,30.75,369.00
+740,Sábado,17:09:49.446095,Jaba Industrial Reforzada,18,30.75,553.50
+740,Sábado,17:09:49.446095,Jaba Industrial Reforzada,17,30.75,522.75
+745,Domingo,17:09:51.049209,Jaba Frutera Grande,5,28.90,144.50
+746,Viernes,17:09:51.660730,Jaba Plástica Azul,9,26.00,234.00
+746,Viernes,17:09:51.660730,Jaba Industrial Reforzada,9,30.75,276.75
+746,Viernes,17:09:51.660730,Jaba Industrial Reforzada,6,30.75,184.50
+748,Viernes,17:09:52.208970,Producto A,19,25.50,484.50
+748,Viernes,17:09:52.208970,Producto A,10,25.50,255.00
+748,Viernes,17:09:52.208970,Producto A,8,25.50,204.00
+749,Martes,17:09:52.474577,Jaba Industrial Reforzada,14,30.75,430.50
+749,Martes,17:09:52.474577,Producto A,8,25.50,204.00
+752,Martes,17:09:53.197707,Jaba Plástica Roja,16,25.50,408.00
+754,Jueves,17:09:53.385195,Producto A,12,25.50,306.00
+754,Jueves,17:09:53.385195,Jaba Plástica Azul,9,26.00,234.00
+754,Jueves,17:09:53.385195,Jaba Plástica Azul,11,26.00,286.00
+756,Miércoles,17:09:54.035196,Jaba Plástica Azul,3,26.00,78.00
+756,Miércoles,17:09:54.035196,Jaba Industrial Reforzada,8,30.75,246.00
+757,Viernes,17:09:54.373114,Jaba Plástica Roja,1,25.50,25.50
+757,Viernes,17:09:54.373114,Jaba Frutera Grande,4,28.90,115.60
+757,Viernes,17:09:54.373114,Jaba Plástica Azul,6,26.00,156.00
+760,Domingo,17:09:55.233310,Jaba Industrial Reforzada,16,30.75,492.00
+762,Lunes,17:09:55.721319,Jaba Frutera Grande,16,28.90,462.40
+762,Lunes,17:09:55.721319,Jaba Frutera Grande,7,28.90,202.30
+762,Lunes,17:09:55.721319,Jaba Plástica Azul,13,26.00,338.00
+765,Miércoles,17:09:56.771578,Jaba Industrial Reforzada,7,30.75,215.25
+767,Miércoles,17:09:57.166652,Jaba Plástica Roja,9,25.50,229.50
+767,Miércoles,17:09:57.166652,Producto A,9,25.50,229.50
+768,Lunes,17:09:57.307267,Jaba Frutera Grande,17,28.90,491.30
+770,Viernes,17:09:58.168969,Jaba Plástica Azul,14,26.00,364.00
+770,Viernes,17:09:58.168969,Jaba Plástica Azul,12,26.00,312.00
+771,Viernes,17:09:58.278355,Jaba Plástica Roja,7,25.50,178.50
+771,Viernes,17:09:58.278355,Jaba Industrial Reforzada,6,30.75,184.50
+775,Miércoles,17:09:58.892629,Jaba Industrial Reforzada,16,30.75,492.00
+780,Lunes,17:10:00.083292,Producto A,10,25.50,255.00
+780,Lunes,17:10:00.083292,Jaba Plástica Roja,1,25.50,25.50
+780,Lunes,17:10:00.083292,Producto A,11,25.50,280.50
+782,Martes,17:10:00.255141,Jaba Frutera Grande,10,28.90,289.00
+782,Martes,17:10:00.255141,Jaba Plástica Azul,4,26.00,104.00
+785,Viernes,17:10:00.648048,Jaba Plástica Roja,10,25.50,255.00
+785,Viernes,17:10:00.648048,Jaba Frutera Grande,9,28.90,260.10
+788,Martes,17:10:02.055110,Jaba Plástica Azul,14,26.00,364.00
+788,Martes,17:10:02.055110,Jaba Plástica Roja,17,25.50,433.50
+792,Lunes,17:10:02.671619,Producto A,19,25.50,484.50
+794,Lunes,17:10:02.958868,Producto A,10,25.50,255.00
+794,Lunes,17:10:02.958868,Jaba Plástica Roja,11,25.50,280.50
+794,Lunes,17:10:02.958868,Jaba Plástica Azul,15,26.00,390.00
+795,Lunes,17:10:03.361358,Jaba Plástica Azul,20,26.00,520.00
+795,Lunes,17:10:03.361358,Jaba Frutera Grande,19,28.90,549.10
+795,Lunes,17:10:03.361358,Producto A,9,25.50,229.50
+796,Viernes,17:10:03.533221,Jaba Frutera Grande,8,28.90,231.20
+800,Sábado,17:10:04.235168,Jaba Plástica Roja,10,25.50,255.00
+803,Domingo,17:10:04.900385,Jaba Plástica Roja,5,25.50,127.50
+803,Domingo,17:10:04.900385,Producto A,11,25.50,280.50
+803,Domingo,17:10:04.900385,Jaba Industrial Reforzada,17,30.75,522.75
+804,Sábado,17:10:05.056626,Jaba Plástica Roja,20,25.50,510.00
+804,Sábado,17:10:05.056626,Jaba Frutera Grande,18,28.90,520.20
+807,Jueves,17:10:05.508871,Producto A,1,25.50,25.50
+807,Jueves,17:10:05.508871,Jaba Frutera Grande,13,28.90,375.70
+807,Jueves,17:10:05.508871,Producto A,19,25.50,484.50
+814,Martes,17:10:07.297920,Jaba Plástica Roja,15,25.50,382.50
+814,Martes,17:10:07.297920,Jaba Frutera Grande,3,28.90,86.70
+819,Miércoles,17:10:19.406896,Jaba Frutera Grande,15,28.90,433.50
+819,Miércoles,17:10:19.406896,Producto A,4,25.50,102.00
+821,Viernes,17:10:19.723509,Jaba Plástica Roja,9,25.50,229.50
+821,Viernes,17:10:19.723509,Jaba Industrial Reforzada,10,30.75,307.50
+821,Viernes,17:10:19.723509,Producto A,16,25.50,408.00
+825,Sábado,17:10:20.348923,Producto A,12,25.50,306.00
+829,Martes,17:10:21.211657,Jaba Plástica Roja,9,25.50,229.50
+831,Lunes,17:10:21.461652,Producto A,8,25.50,204.00
+831,Lunes,17:10:21.461652,Jaba Industrial Reforzada,19,30.75,584.25
+831,Lunes,17:10:21.461652,Producto A,19,25.50,484.50
+832,Jueves,17:10:22.104652,Jaba Plástica Azul,4,26.00,104.00
+832,Jueves,17:10:22.104652,Jaba Plástica Azul,17,26.00,442.00
+842,Viernes,17:10:24.580005,Jaba Frutera Grande,11,28.90,317.90
+845,Sábado,17:10:25.330456,Jaba Plástica Roja,15,25.50,382.50
+845,Sábado,17:10:25.330456,Jaba Industrial Reforzada,16,30.75,492.00
+845,Sábado,17:10:25.330456,Jaba Plástica Roja,3,25.50,76.50
+850,Sábado,17:10:25.955675,Producto A,18,25.50,459.00
+852,Jueves,17:10:26.228892,Jaba Industrial Reforzada,9,30.75,276.75
+852,Jueves,17:10:26.228892,Jaba Plástica Azul,5,26.00,130.00
+852,Jueves,17:10:26.228892,Jaba Plástica Azul,9,26.00,234.00
+854,Jueves,17:10:27.230915,Jaba Plástica Azul,5,26.00,130.00
+854,Jueves,17:10:27.230915,Jaba Plástica Roja,6,25.50,153.00
+854,Jueves,17:10:27.230915,Jaba Industrial Reforzada,10,30.75,307.50
+859,Lunes,17:10:27.962436,Jaba Plástica Azul,11,26.00,286.00
+859,Lunes,17:10:27.962436,Jaba Plástica Azul,5,26.00,130.00
+859,Lunes,17:10:27.962436,Jaba Plástica Roja,11,25.50,280.50
+864,Lunes,17:10:29.157226,Jaba Industrial Reforzada,16,30.75,492.00
+864,Lunes,17:10:29.157226,Jaba Industrial Reforzada,11,30.75,338.25
+865,Martes,17:10:29.360350,Jaba Plástica Roja,14,25.50,357.00
+865,Martes,17:10:29.360350,Jaba Plástica Roja,15,25.50,382.50
+865,Martes,17:10:29.360350,Jaba Frutera Grande,13,28.90,375.70
+866,Lunes,17:10:29.749091,Jaba Industrial Reforzada,19,30.75,584.25
+866,Lunes,17:10:29.749091,Jaba Frutera Grande,3,28.90,86.70
+866,Lunes,17:10:29.749091,Jaba Industrial Reforzada,8,30.75,246.00
+871,Lunes,17:10:30.797883,Producto A,4,25.50,102.00
+873,Viernes,17:10:31.049937,Jaba Industrial Reforzada,19,30.75,584.25
+873,Viernes,17:10:31.049937,Jaba Frutera Grande,10,28.90,289.00
+875,Viernes,17:10:31.243483,Jaba Plástica Azul,18,26.00,468.00
+876,Sábado,17:10:31.546384,Jaba Frutera Grande,3,28.90,86.70
+876,Sábado,17:10:31.546384,Jaba Plástica Roja,19,25.50,484.50
+877,Miércoles,17:10:32.025078,Jaba Frutera Grande,4,28.90,115.60
+880,Domingo,17:10:32.600859,Jaba Frutera Grande,13,28.90,375.70
+880,Domingo,17:10:32.600859,Jaba Frutera Grande,14,28.90,404.60
+882,Viernes,17:10:32.899761,Jaba Industrial Reforzada,2,30.75,61.50
+882,Viernes,17:10:32.899761,Jaba Frutera Grande,12,28.90,346.80
+882,Viernes,17:10:32.899761,Producto A,2,25.50,51.00
+884,Viernes,17:10:33.165444,Producto A,12,25.50,306.00
+884,Viernes,17:10:33.165444,Jaba Frutera Grande,11,28.90,317.90
+889,Miércoles,17:10:34.619018,Jaba Frutera Grande,2,28.90,57.80
+889,Miércoles,17:10:34.619018,Jaba Plástica Roja,4,25.50,102.00
+895,Sábado,17:10:35.500012,Jaba Industrial Reforzada,19,30.75,584.25
+899,Domingo,17:10:36.612354,Producto A,1,25.50,25.50
+899,Domingo,17:10:36.612354,Jaba Plástica Roja,13,25.50,331.50
+899,Domingo,17:10:36.612354,Producto A,20,25.50,510.00
+900,Viernes,17:10:36.903854,Jaba Plástica Roja,10,25.50,255.00
+900,Viernes,17:10:36.903854,Jaba Frutera Grande,20,28.90,578.00
+901,Martes,17:10:37.042655,Jaba Frutera Grande,14,28.90,404.60
+901,Martes,17:10:37.042655,Jaba Plástica Roja,7,25.50,178.50
+908,Miércoles,17:10:38.056865,Jaba Frutera Grande,6,28.90,173.40
+908,Miércoles,17:10:38.056865,Jaba Plástica Roja,20,25.50,510.00
+908,Miércoles,17:10:38.056865,Jaba Industrial Reforzada,11,30.75,338.25
+909,Miércoles,17:10:38.173477,Jaba Plástica Roja,5,25.50,127.50
+909,Miércoles,17:10:38.173477,Jaba Industrial Reforzada,18,30.75,553.50
+909,Miércoles,17:10:38.173477,Jaba Industrial Reforzada,1,30.75,30.75
+916,Lunes,17:10:39.696582,Producto A,13,25.50,331.50
+921,Martes,17:11:10.042099,Jaba Frutera Grande,4,28.90,115.60
+921,Martes,17:11:10.042099,Jaba Plástica Azul,15,26.00,390.00
+922,Domingo,17:11:10.656062,Jaba Industrial Reforzada,15,30.75,461.25
+922,Domingo,17:11:10.656062,Jaba Plástica Roja,5,25.50,127.50
+922,Domingo,17:11:10.656062,Jaba Frutera Grande,10,28.90,289.00
+925,Lunes,17:11:11.055971,Producto A,13,25.50,331.50
+925,Lunes,17:11:11.055971,Jaba Industrial Reforzada,8,30.75,246.00
+925,Lunes,17:11:11.055971,Producto A,10,25.50,255.00
+928,Domingo,17:11:11.721083,Jaba Plástica Roja,11,25.50,280.50
+928,Domingo,17:11:11.721083,Jaba Frutera Grande,13,28.90,375.70
+932,Lunes,17:11:12.549151,Producto A,12,25.50,306.00
+935,Domingo,17:11:13.349519,Jaba Plástica Roja,2,25.50,51.00
+935,Domingo,17:11:13.349519,Jaba Plástica Azul,3,26.00,78.00
+938,Viernes,17:11:13.858342,Jaba Plástica Roja,18,25.50,459.00
+941,Miércoles,17:11:14.382502,Jaba Plástica Roja,17,25.50,433.50
+941,Miércoles,17:11:14.382502,Producto A,12,25.50,306.00
+942,Domingo,17:11:14.601241,Jaba Industrial Reforzada,20,30.75,615.00
+946,Miércoles,17:11:15.620352,Jaba Plástica Azul,14,26.00,364.00
+949,Jueves,17:11:16.036371,Jaba Plástica Roja,16,25.50,408.00
+950,Lunes,17:11:16.114491,Jaba Plástica Roja,17,25.50,433.50
+950,Lunes,17:11:16.114491,Jaba Industrial Reforzada,10,30.75,307.50
+950,Lunes,17:11:16.114491,Jaba Frutera Grande,10,28.90,289.00
+954,Lunes,17:11:17.643879,Producto A,16,25.50,408.00
+957,Miércoles,17:11:17.896364,Jaba Frutera Grande,20,28.90,578.00
+961,Lunes,17:11:18.713401,Jaba Plástica Azul,20,26.00,520.00
+970,Viernes,17:11:21.353227,Producto A,2,25.50,51.00
+970,Viernes,17:11:21.353227,Jaba Frutera Grande,2,28.90,57.80
+970,Viernes,17:11:21.353227,Jaba Frutera Grande,19,28.90,549.10
+971,Jueves,17:11:21.493846,Jaba Frutera Grande,12,28.90,346.80
+971,Jueves,17:11:21.493846,Jaba Frutera Grande,3,28.90,86.70
+971,Jueves,17:11:21.493846,Producto A,8,25.50,204.00
+983,Sábado,17:11:26.533036,Jaba Industrial Reforzada,16,30.75,492.00
+983,Sábado,17:11:26.533036,Jaba Plástica Roja,16,25.50,408.00
+986,Sábado,17:11:28.104013,Jaba Frutera Grande,18,28.90,520.20
+986,Sábado,17:11:28.104013,Jaba Industrial Reforzada,19,30.75,584.25
+986,Sábado,17:11:28.104013,Jaba Frutera Grande,12,28.90,346.80
+993,Jueves,17:11:31.346234,Jaba Frutera Grande,14,28.90,404.60
+993,Jueves,17:11:31.346234,Jaba Plástica Azul,17,26.00,442.00
+993,Jueves,17:11:31.346234,Jaba Frutera Grande,14,28.90,404.60
+996,Martes,17:11:32.333943,Jaba Industrial Reforzada,2,30.75,61.50
+996,Martes,17:11:32.333943,Jaba Plástica Roja,6,25.50,153.00
+996,Martes,17:11:32.333943,Jaba Plástica Roja,19,25.50,484.50
+1000,Martes,17:11:33.115878,Jaba Plástica Roja,11,25.50,280.50
+1000,Martes,17:11:33.115878,Jaba Frutera Grande,9,28.90,260.10
+1001,Domingo,17:11:33.209607,Jaba Plástica Azul,2,26.00,52.00
+1002,Viernes,17:11:33.350224,Jaba Frutera Grande,11,28.90,317.90
+1005,Jueves,17:11:34.544899,Jaba Frutera Grande,12,28.90,346.80
+1005,Jueves,17:11:34.544899,Jaba Plástica Azul,1,26.00,26.00
+1005,Jueves,17:11:34.544899,Jaba Plástica Azul,11,26.00,286.00
+1007,Martes,17:11:35.187965,Producto A,11,25.50,280.50
+1007,Martes,17:11:35.187965,Producto A,14,25.50,357.00
+1007,Martes,17:11:35.187965,Producto A,6,25.50,153.00
+1008,Viernes,17:11:35.485911,Jaba Plástica Roja,8,25.50,204.00
+1008,Viernes,17:11:35.485911,Jaba Plástica Azul,1,26.00,26.00
+1008,Viernes,17:11:35.485911,Jaba Industrial Reforzada,20,30.75,615.00
+1009,Viernes,17:11:35.751659,Jaba Plástica Azul,11,26.00,286.00
+1010,Jueves,17:11:35.923509,Jaba Plástica Roja,3,25.50,76.50
+1010,Jueves,17:11:35.923509,Jaba Industrial Reforzada,5,30.75,153.75
+1010,Jueves,17:11:35.923509,Producto A,19,25.50,484.50
+1012,Viernes,17:11:36.240377,Jaba Plástica Roja,12,25.50,306.00
+1015,Viernes,17:11:37.475467,Jaba Plástica Azul,8,26.00,208.00
+1015,Viernes,17:11:37.475467,Jaba Plástica Roja,18,25.50,459.00
+1016,Sábado,17:11:37.634597,Producto A,5,25.50,127.50
+1016,Sábado,17:11:37.634597,Jaba Plástica Roja,5,25.50,127.50
+1020,Sábado,15:25:28.912413,Producto A,15,25.50,382.50
+1020,Sábado,15:25:28.912413,Producto A,7,25.50,178.50
+1021,Martes,15:25:29.375495,Producto A,1,25.50,25.50
+1021,Martes,15:25:29.375495,Producto A,7,25.50,178.50
+1021,Martes,15:25:29.375495,Producto A,20,25.50,510.00
+1028,Sábado,15:25:31.724017,Producto A,19,25.50,484.50
+1028,Sábado,15:25:31.724017,Producto A,1,25.50,25.50
+1028,Sábado,15:25:31.724017,Producto A,16,25.50,408.00
+1030,Sábado,15:25:32.288914,Producto A,2,25.50,51.00
+1030,Sábado,15:25:32.288914,Producto A,10,25.50,255.00
+1032,Sábado,15:25:32.935203,Producto A,7,25.50,178.50
+1040,Miércoles,15:25:36.367316,Producto A,6,25.50,153.00
+1040,Miércoles,15:25:36.367316,Producto A,1,25.50,25.50
+1040,Miércoles,15:25:36.367316,Producto A,14,25.50,357.00
+1047,Sábado,15:25:39.169390,Producto A,16,25.50,408.00
+1047,Sábado,15:25:39.169390,Producto A,11,25.50,280.50
+1047,Sábado,15:25:39.169390,Producto A,17,25.50,433.50
+1049,Viernes,15:25:39.629640,Producto A,7,25.50,178.50
+1049,Viernes,15:25:39.629640,Producto A,15,25.50,382.50
+1050,Sábado,15:25:40.601822,Producto A,7,25.50,178.50
+1050,Sábado,15:25:40.601822,Producto A,12,25.50,306.00
+1050,Sábado,15:25:40.601822,Producto A,19,25.50,484.50
+1051,Miércoles,15:25:40.758058,Producto A,14,25.50,357.00
+1051,Miércoles,15:25:40.758058,Producto A,10,25.50,255.00
+1051,Miércoles,15:25:40.758058,Producto A,19,25.50,484.50
+1055,Miércoles,15:25:41.371815,Producto A,9,25.50,229.50
+1056,Domingo,15:25:42.046161,Producto A,16,25.50,408.00
+1058,Jueves,15:25:42.501463,Producto A,8,25.50,204.00
+1058,Jueves,15:25:42.501463,Producto A,13,25.50,331.50
+1059,Lunes,15:25:42.938934,Producto A,4,25.50,102.00
+1059,Lunes,15:25:42.938934,Producto A,3,25.50,76.50
+1059,Lunes,15:25:42.938934,Producto A,15,25.50,382.50
+1062,Domingo,15:25:43.410047,Producto A,8,25.50,204.00
+1063,Domingo,15:25:43.503793,Producto A,15,25.50,382.50
+1063,Domingo,15:25:43.503793,Producto A,10,25.50,255.00
+1063,Domingo,15:25:43.503793,Producto A,2,25.50,51.00
+1064,Domingo,15:25:43.633584,Producto A,5,25.50,127.50
+1064,Domingo,15:25:43.633584,Producto A,11,25.50,280.50
+1068,Martes,15:25:44.597458,Producto A,15,25.50,382.50
+1069,Miércoles,15:25:44.728122,Producto A,10,25.50,255.00
+1069,Miércoles,15:25:44.728122,Producto A,11,25.50,280.50
+1069,Miércoles,15:25:44.728122,Producto A,18,25.50,459.00
+1070,Jueves,15:25:45.024977,Producto A,2,25.50,51.00
+1080,Martes,15:25:47.781850,Producto A,18,25.50,459.00
+1085,Jueves,15:25:50.204810,Producto A,2,25.50,51.00
+1086,Jueves,15:25:50.435093,Producto A,17,25.50,433.50
+1098,Martes,15:25:52.710219,Producto A,19,25.50,484.50
+1098,Martes,15:25:52.710219,Producto A,14,25.50,357.00
+1099,Viernes,15:25:53.152448,Producto A,8,25.50,204.00
+1103,Lunes,15:25:53.719389,Producto A,1,25.50,25.50
+1105,Viernes,15:25:54.318353,Producto A,2,25.50,51.00
+1106,Viernes,15:25:54.505560,Producto A,15,25.50,382.50
+1106,Viernes,15:25:54.505560,Producto A,16,25.50,408.00
+1120,Lunes,16:18:15.424405,Producto A,1,25.50,25.50
+1120,Lunes,16:18:15.424405,Producto A,19,25.50,484.50
+1120,Lunes,16:18:15.424405,Producto A,12,25.50,306.00
+1124,Domingo,16:18:16.661269,Producto A,20,25.50,510.00
+1124,Domingo,16:18:16.661269,Producto A,15,25.50,382.50
+1125,Lunes,16:18:16.845772,Producto A,2,25.50,51.00
+1126,Domingo,16:18:17.953184,Producto A,8,25.50,204.00
+1126,Domingo,16:18:17.953184,Producto A,17,25.50,433.50
+1135,Viernes,16:18:22.706166,Producto A,8,25.50,204.00
+1136,Domingo,16:18:22.989323,Producto A,14,25.50,357.00
+1136,Domingo,16:18:22.989323,Producto A,8,25.50,204.00
+1138,Sábado,16:18:24.198115,Producto A,11,25.50,280.50
+1139,Domingo,16:18:24.348366,Producto A,7,25.50,178.50
+1139,Domingo,16:18:24.348366,Producto A,11,25.50,280.50
+1141,Domingo,16:18:24.873322,Producto A,2,25.50,51.00
+1141,Domingo,16:18:24.873322,Producto A,18,25.50,459.00
+1141,Domingo,16:18:24.873322,Producto A,13,25.50,331.50
+1142,Miércoles,16:18:25.437946,Producto A,7,25.50,178.50
+1142,Miércoles,16:18:25.437946,Producto A,12,25.50,306.00
+1143,Sábado,16:18:25.701842,Producto A,2,25.50,51.00
+1143,Sábado,16:18:25.701842,Producto A,9,25.50,229.50
+1144,Martes,16:18:25.940469,Producto A,6,25.50,153.00
+1144,Martes,16:18:25.940469,Producto A,11,25.50,280.50
+1145,Martes,16:18:26.240324,Producto A,20,25.50,510.00
+1145,Martes,16:18:26.240324,Producto A,11,25.50,280.50
+1146,Lunes,16:18:27.143725,Producto A,16,25.50,408.00
+1146,Lunes,16:18:27.143725,Producto A,20,25.50,510.00
+1153,Viernes,16:18:28.657981,Producto A,11,25.50,280.50
+1153,Viernes,16:18:28.657981,Producto A,2,25.50,51.00
+1153,Viernes,16:18:28.657981,Producto A,7,25.50,178.50
+1154,Miércoles,16:18:28.799820,Producto A,6,25.50,153.00
+1154,Miércoles,16:18:28.799820,Producto A,7,25.50,178.50
+1154,Miércoles,16:18:28.799820,Producto A,10,25.50,255.00
+1155,Domingo,16:18:29.323287,Producto A,20,25.50,510.00
+1155,Domingo,16:18:29.323287,Producto A,11,25.50,280.50
+1160,Lunes,16:18:30.158426,Producto A,20,25.50,510.00
+1160,Lunes,16:18:30.158426,Producto A,5,25.50,127.50
+1160,Lunes,16:18:30.158426,Producto A,14,25.50,357.00
+1163,Miércoles,16:18:31.759525,Producto A,10,25.50,255.00
+1165,Lunes,16:18:32.022685,Producto A,15,25.50,382.50
+1167,Viernes,16:18:32.300641,Producto A,13,25.50,331.50
+1167,Viernes,16:18:32.300641,Producto A,16,25.50,408.00
+1168,Jueves,16:18:32.545314,Producto A,14,25.50,357.00
+1172,Miércoles,16:18:33.853529,Producto A,10,25.50,255.00
+1172,Miércoles,16:18:33.853529,Producto A,7,25.50,178.50
+1175,Jueves,16:18:34.401517,Producto A,1,25.50,25.50
+1175,Jueves,16:18:34.401517,Producto A,19,25.50,484.50
+1179,Lunes,16:18:34.868510,Producto A,3,25.50,76.50
+1179,Lunes,16:18:34.868510,Producto A,14,25.50,357.00
+1181,Domingo,16:18:35.118363,Producto A,7,25.50,178.50
+1181,Domingo,16:18:35.118363,Producto A,9,25.50,229.50
+1181,Domingo,16:18:35.118363,Producto A,5,25.50,127.50
+1184,Viernes,16:18:36.102729,Producto A,3,25.50,76.50
+1184,Viernes,16:18:36.102729,Producto A,11,25.50,280.50
+1184,Viernes,16:18:36.102729,Producto A,8,25.50,204.00
+1186,Martes,16:18:36.450602,Producto A,2,25.50,51.00
+1187,Sábado,16:18:36.560543,Producto A,10,25.50,255.00
+1187,Sábado,16:18:36.560543,Producto A,8,25.50,204.00
+1190,Sábado,16:18:37.123396,Producto A,15,25.50,382.50
+1190,Sábado,16:18:37.123396,Producto A,9,25.50,229.50
+1190,Sábado,16:18:37.123396,Producto A,13,25.50,331.50
+1191,Viernes,16:18:37.898185,Producto A,7,25.50,178.50
+1193,Martes,16:18:38.627545,Producto A,14,25.50,357.00
+1193,Martes,16:18:38.627545,Producto A,4,25.50,102.00
+1193,Martes,16:18:38.627545,Producto A,1,25.50,25.50
+1196,Sábado,16:18:40.012041,Producto A,14,25.50,357.00
+1198,Lunes,16:18:40.570029,Producto A,6,25.50,153.00
+1198,Lunes,16:18:40.570029,Producto A,9,25.50,229.50
+1200,Domingo,16:18:40.954547,Producto A,15,25.50,382.50
+1200,Domingo,16:18:40.954547,Producto A,7,25.50,178.50
+1200,Domingo,16:18:40.954547,Producto A,18,25.50,459.00
+1202,Jueves,16:18:42.340593,Producto A,1,25.50,25.50
+1202,Jueves,16:18:42.340593,Producto A,6,25.50,153.00
+1202,Jueves,16:18:42.340593,Producto A,7,25.50,178.50
+1203,Domingo,16:18:42.680268,Producto A,1,25.50,25.50
+1204,Domingo,16:18:42.795514,Producto A,14,25.50,357.00
+1204,Domingo,16:18:42.795514,Producto A,3,25.50,76.50
+1205,Jueves,16:18:42.980196,Producto A,5,25.50,127.50
+1205,Jueves,16:18:42.980196,Producto A,1,25.50,25.50
+1205,Jueves,16:18:42.980196,Producto A,12,25.50,306.00
+1213,Domingo,16:18:45.463304,Producto A,1,25.50,25.50
+1213,Domingo,16:18:45.463304,Producto A,20,25.50,510.00
+1213,Domingo,16:18:45.463304,Producto A,19,25.50,484.50
+1219,Jueves,16:18:46.972596,Producto A,1,25.50,25.50
+1219,Jueves,16:18:46.972596,Producto A,10,25.50,255.00
+1225,Miércoles,10:30:00,Producto A,20,25.50,510.00
+1225,Miércoles,10:30:00,Producto A,15,25.50,382.50
+1225,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1226,Miércoles,10:30:00,Producto A,16,25.50,408.00
+1226,Miércoles,10:30:00,Producto A,4,25.50,102.00
+1231,Miércoles,10:30:00,Producto A,18,25.50,459.00
+1231,Miércoles,10:30:00,Producto A,18,25.50,459.00
+1232,Miércoles,10:30:00,Producto A,16,25.50,408.00
+1246,Miércoles,10:30:00,Producto A,6,25.50,153.00
+1246,Miércoles,10:30:00,Producto A,12,25.50,306.00
+1246,Miércoles,10:30:00,Producto A,10,25.50,255.00
+1247,Miércoles,10:30:00,Producto A,18,25.50,459.00
+1249,Miércoles,10:30:00,Producto A,2,25.50,51.00
+1249,Miércoles,10:30:00,Producto A,10,25.50,255.00
+1251,Miércoles,10:30:00,Producto A,15,25.50,382.50
+1251,Miércoles,10:30:00,Producto A,20,25.50,510.00
+1255,Miércoles,10:30:00,Producto A,12,25.50,306.00
+1264,Miércoles,10:30:00,Producto A,7,25.50,178.50
+1264,Miércoles,10:30:00,Producto A,8,25.50,204.00
+1266,Miércoles,10:30:00,Producto A,7,25.50,178.50
+1266,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1267,Miércoles,10:30:00,Producto A,19,25.50,484.50
+1267,Miércoles,10:30:00,Producto A,10,25.50,255.00
+1267,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1268,Miércoles,10:30:00,Producto A,11,25.50,280.50
+1269,Miércoles,10:30:00,Producto A,18,25.50,459.00
+1269,Miércoles,10:30:00,Producto A,6,25.50,153.00
+1272,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1272,Miércoles,10:30:00,Producto A,1,25.50,25.50
+1277,Miércoles,10:30:00,Producto A,8,25.50,204.00
+1278,Miércoles,10:30:00,Producto A,5,25.50,127.50
+1278,Miércoles,10:30:00,Producto A,13,25.50,331.50
+1283,Miércoles,10:30:00,Producto A,10,25.50,255.00
+1283,Miércoles,10:30:00,Producto A,2,25.50,51.00
+1284,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1284,Miércoles,10:30:00,Producto A,9,25.50,229.50
+1284,Miércoles,10:30:00,Producto A,7,25.50,178.50
+1287,Miércoles,10:30:00,Producto A,12,25.50,306.00
+1289,Miércoles,10:30:00,Producto A,18,25.50,459.00
+1289,Miércoles,10:30:00,Producto A,16,25.50,408.00
+1289,Miércoles,10:30:00,Producto A,6,25.50,153.00
+1290,Miércoles,10:30:00,Producto A,6,25.50,153.00
+1290,Miércoles,10:30:00,Producto A,3,25.50,76.50
+1290,Miércoles,10:30:00,Producto A,8,25.50,204.00
+1295,Miércoles,10:30:00,Producto A,11,25.50,280.50
+1295,Miércoles,10:30:00,Producto A,20,25.50,510.00
+1296,Miércoles,10:30:00,Producto A,17,25.50,433.50
+1297,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1297,Miércoles,10:30:00,Producto A,9,25.50,229.50
+1297,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1302,Miércoles,10:30:00,Producto A,1,25.50,25.50
+1302,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1304,Miércoles,10:30:00,Producto A,14,25.50,357.00
+1304,Miércoles,10:30:00,Producto A,10,25.50,255.00
+1305,Miércoles,10:30:00,Producto A,5,25.50,127.50
+1306,Miércoles,10:30:00,Producto A,8,25.50,204.00
+1306,Miércoles,10:30:00,Producto A,16,25.50,408.00
+1309,Miércoles,10:30:00,Producto A,6,25.50,153.00
+1312,Miércoles,10:30:00,Producto A,17,25.50,433.50
+1313,Miércoles,10:30:00,Producto A,8,25.50,204.00
+1313,Miércoles,10:30:00,Producto A,19,25.50,484.50
+1314,Miércoles,10:30:00,Producto A,9,25.50,229.50
+1314,Miércoles,10:30:00,Producto A,6,25.50,153.00
+1314,Miércoles,10:30:00,Producto A,8,25.50,204.00

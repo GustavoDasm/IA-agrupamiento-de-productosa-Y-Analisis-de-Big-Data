@@ -1,0 +1,6 @@
+﻿SELECT f.fecha, f.hora, f.serie, a.nombre, d.cantidad, d.preuni, c.apellidos FROM factura as f 
+inner join detfactu as d on f.idfactura = d.idfactura
+inner join articulos as a on d.idproduct = a.idproduct
+inner join clientes as c on f.idcliente = c.idcliente
+WHERE f.fecha >= '2025-01-01' AND f.fecha < '2025-2-01' AND a.nombre LIKE 'GASOHOL REGULAR%';
+
